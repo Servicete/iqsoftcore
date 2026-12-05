@@ -4,80 +4,86 @@
 const APPS_INDEX = {
   fi: {
     metaTitle: "Tuotteet | IQSoftCore",
-    metaDescription: "IqSoftCoren tuotteet: iqFleetSync™, iqRallyNote™ ja iqWorkLog™. iqRallyNote™ ja iqWorkLog™ ovat tulossa.",
+    metaDescription: "IqSoftCoren tuotteet: iqFleetSync™, iqRallyNote™, iqWorkLog™ ja iqArcWeld™. iqRallyNote™, iqWorkLog™ ja iqArcWeld™ ovat tulossa.",
     title: "Tuotteet",
-    intro: "IqSoftCoren tuotteet. iqFleetSync™ on käytettävissä selaimessa. iqRallyNote™ ja iqWorkLog™ ovat tulossa. Avaa nimi, niin näet tuotteen sivun.",
+    intro: "IqSoftCoren tuotteet. iqFleetSync™ on käytettävissä selaimessa. iqRallyNote™, iqWorkLog™ ja iqArcWeld™ ovat tulossa. Avaa nimi, niin näet tuotteen sivun.",
     openPage: "Avaa sivu",
     help: "Ohjekeskus",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "Android-sovellus työajanseurantaan. 14 päivän ilmainen kokeilu, sen jälkeen kertamaksu. Yli 70 kieltä. Entinen Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync", "Yrityksen, huollon ja kuljettajien yhteinen paikka huoltoihin ja korjauksiin. Selaimessa, ei asennusta. 30 päivän kokeilu."],
       ["iqrallynote.html", "iqRallyNote", "Android-tablettisovellus rallinuottien muokkaukseen. Nuotitus puhesanelulla, oma symbolikirjasto, kilpailutila ja PDF-vienti. Sisältö säilyy käyttäjän laitteella."],
+      ["iqarcweld.html", "iqArcWeld™", "Windows-ohjelma, joka tekee hitsausrobotille valmiin hitsausohjelman suoraan 3D-mallista."],
     ],
   },
   en: {
     metaTitle: "Products | IQSoftCore",
-    metaDescription: "IqSoftCore products: iqFleetSync™, iqRallyNote™ and iqWorkLog™. iqRallyNote™ and iqWorkLog™ are coming.",
+    metaDescription: "IqSoftCore products: iqFleetSync™, iqRallyNote™, iqWorkLog™ and iqArcWeld™. iqRallyNote™, iqWorkLog™ and iqArcWeld™ are coming.",
     title: "Products",
-    intro: "IqSoftCore’s products. iqFleetSync™ is available in the browser. iqRallyNote™ and iqWorkLog™ are coming. Open a name to see that product’s page.",
+    intro: "IqSoftCore’s products. iqFleetSync™ is available in the browser. iqRallyNote™, iqWorkLog™ and iqArcWeld™ are coming. Open a name to see that product’s page.",
     openPage: "Open page",
     help: "Help center",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "Android timesheet app. A 14-day free trial, then a one-time purchase. 70+ languages. Formerly Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync", "One place for the company, maintenance and drivers to keep services and repairs up to date. In the browser, nothing to install. 30-day trial."],
       ["iqrallynote.html", "iqRallyNote", "An Android tablet app for editing rally pace notes. Recce by voice dictation, your own symbol library, competition mode, and PDF export. Content stays on the user’s device."],
+      ["iqarcweld.html", "iqArcWeld™", "A Windows program that turns a 3D model directly into a ready welding program for a welding robot."],
     ],
   },
   sv: {
     metaTitle: "Produkter | IQSoftCore",
-    metaDescription: "IqSoftCores produkter: iqFleetSync™, iqRallyNote™ och iqWorkLog™. iqRallyNote™ och iqWorkLog™ kommer.",
+    metaDescription: "IqSoftCores produkter: iqFleetSync™, iqRallyNote™, iqWorkLog™ och iqArcWeld™. iqRallyNote™, iqWorkLog™ och iqArcWeld™ kommer.",
     title: "Produkter",
-    intro: "IqSoftCores produkter. iqFleetSync™ finns i webbläsaren. iqRallyNote™ och iqWorkLog™ kommer. Öppna ett namn för att se produktens sida.",
+    intro: "IqSoftCores produkter. iqFleetSync™ finns i webbläsaren. iqRallyNote™, iqWorkLog™ och iqArcWeld™ kommer. Öppna ett namn för att se produktens sida.",
     openPage: "Öppna sidan",
     help: "Hjälpcenter",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "Android-app för tidrapportering. 14 dagars gratis prov, sedan ett engångsköp. Över 70 språk. Tidigare Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync", "En gemensam plats för företaget, underhållet och förarna. Service och reparationer hålls aktuella. I webbläsaren, inget att installera. 30 dagars prov."],
       ["iqrallynote.html", "iqRallyNote", "Android-surfplatteapp för att redigera rallyanteckningar. Recce med röstdiktering, eget symbolbibliotek, tävlingsläge och PDF-export. Innehållet stannar på användarens enhet."],
+      ["iqarcweld.html", "iqArcWeld™", "Ett Windows-program som gör ett färdigt svetsprogram åt en svetsrobot direkt från en 3D-modell."],
     ],
   },
   no: {
     metaTitle: "Produkter | IQSoftCore",
-    metaDescription: "IqSoftCores produkter: iqFleetSync™, iqRallyNote™ og iqWorkLog™. iqRallyNote™ og iqWorkLog™ kommer.",
+    metaDescription: "IqSoftCores produkter: iqFleetSync™, iqRallyNote™, iqWorkLog™ og iqArcWeld™. iqRallyNote™, iqWorkLog™ og iqArcWeld™ kommer.",
     title: "Produkter",
-    intro: "IqSoftCores produkter. iqFleetSync™ finnes i nettleseren. iqRallyNote™ og iqWorkLog™ kommer. Åpne et navn for å se produktets side.",
+    intro: "IqSoftCores produkter. iqFleetSync™ finnes i nettleseren. iqRallyNote™, iqWorkLog™ og iqArcWeld™ kommer. Åpne et navn for å se produktets side.",
     openPage: "Åpne siden",
     help: "Hjelpesenter",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "Android-app for timeføring. 14 dagers gratis prøve, deretter et engangskjøp. Over 70 språk. Tidligere Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync", "Ett sted for bedriften, vedlikeholdet og sjåførene. Service og reparasjoner holdes oppdatert. I nettleseren, ingenting å installere. 30 dagers prøve."],
       ["iqrallynote.html", "iqRallyNote", "Android-nettbrettapp for å redigere rallynotater. Recce med talediktering, eget symbolbibliotek, konkurransemodus og PDF-eksport. Innholdet blir på brukerens enhet."],
+      ["iqarcweld.html", "iqArcWeld™", "Et Windows-program som lager et ferdig sveiseprogram til en sveiserobot direkte fra en 3D-modell."],
     ],
   },
   da: {
     metaTitle: "Produkter | IQSoftCore",
-    metaDescription: "IqSoftCores produkter: iqFleetSync™, iqRallyNote™ og iqWorkLog™. iqRallyNote™ og iqWorkLog™ er på vej.",
+    metaDescription: "IqSoftCores produkter: iqFleetSync™, iqRallyNote™, iqWorkLog™ og iqArcWeld™. iqRallyNote™, iqWorkLog™ og iqArcWeld™ er på vej.",
     title: "Produkter",
-    intro: "IqSoftCores produkter. iqFleetSync™ findes i browseren. iqRallyNote™ og iqWorkLog™ er på vej. Åbn et navn for at se produktets side.",
+    intro: "IqSoftCores produkter. iqFleetSync™ findes i browseren. iqRallyNote™, iqWorkLog™ og iqArcWeld™ er på vej. Åbn et navn for at se produktets side.",
     openPage: "Åbn siden",
     help: "Hjælpecenter",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "Android-app til timeregistrering. 14 dages gratis prøve, derefter et engangskøb. Over 70 sprog. Tidligere Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync", "Ét sted for virksomheden, vedligeholdet og chaufførerne. Service og reparationer holdes ajour. I browseren, intet at installere. 30 dages prøve."],
       ["iqrallynote.html", "iqRallyNote", "Android-tabletapp til redigering af rallynoter. Recce med stemmediktering, eget symbolbibliotek, konkurrencetilstand og PDF-eksport. Indholdet bliver på brugerens enhed."],
+      ["iqarcweld.html", "iqArcWeld™", "Et Windows-program, der laver et færdigt svejseprogram til en svejserobot direkte ud fra en 3D-model."],
     ],
   },
   de: {
     metaTitle: "Produkte | IQSoftCore",
-    metaDescription: "Produkte von IqSoftCore: iqFleetSync™, iqRallyNote™ und iqWorkLog™. iqRallyNote™ und iqWorkLog™ sind in Vorbereitung.",
+    metaDescription: "Produkte von IqSoftCore: iqFleetSync™, iqRallyNote™, iqWorkLog™ und iqArcWeld™. iqRallyNote™, iqWorkLog™ und iqArcWeld™ sind in Vorbereitung.",
     title: "Produkte",
-    intro: "Die Produkte von IqSoftCore. iqFleetSync™ ist im Browser verfügbar. iqRallyNote™ und iqWorkLog™ sind in Vorbereitung. Öffnen Sie einen Namen, um die Seite des Produkts zu sehen.",
+    intro: "Die Produkte von IqSoftCore. iqFleetSync™ ist im Browser verfügbar. iqRallyNote™, iqWorkLog™ und iqArcWeld™ sind in Vorbereitung. Öffnen Sie einen Namen, um die Seite des Produkts zu sehen.",
     openPage: "Seite öffnen",
     help: "Hilfe",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "Android-App zur Zeiterfassung. 14 Tage kostenlos testen, danach ein Einmalkauf. Über 70 Sprachen. Früher Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync", "Ein Ort für Unternehmen, Werkstatt und Fahrer. Wartung und Reparaturen bleiben aktuell. Im Browser, nichts zu installieren. 30 Tage testen."],
       ["iqrallynote.html", "iqRallyNote", "Android-Tablet-App zum Bearbeiten von Rallye-Aufschrieben. Recce per Sprachdiktat, eigene Symbolbibliothek, Wettbewerbsmodus und PDF-Export. Der Inhalt bleibt auf dem Gerät des Nutzers."],
+      ["iqarcweld.html", "iqArcWeld™", "Ein Windows-Programm, das direkt aus einem 3D-Modell ein fertiges Schweißprogramm für einen Schweißroboter erstellt."],
     ],
   },
   nl: {
@@ -95,28 +101,30 @@ const APPS_INDEX = {
   },
   fr: {
     metaTitle: "Produits | IQSoftCore",
-    metaDescription: "Produits IqSoftCore : iqFleetSync™, iqRallyNote™ et iqWorkLog™. iqRallyNote™ et iqWorkLog™ sont à venir.",
+    metaDescription: "Produits IqSoftCore : iqFleetSync™, iqRallyNote™, iqWorkLog™ et iqArcWeld™. iqRallyNote™, iqWorkLog™ et iqArcWeld™ sont à venir.",
     title: "Produits",
-    intro: "Les produits d’IqSoftCore. iqFleetSync™ est disponible dans le navigateur. iqRallyNote™ et iqWorkLog™ sont à venir. Ouvrez un nom pour voir la page du produit.",
+    intro: "Les produits d’IqSoftCore. iqFleetSync™ est disponible dans le navigateur. iqRallyNote™, iqWorkLog™ et iqArcWeld™ sont à venir. Ouvrez un nom pour voir la page du produit.",
     openPage: "Ouvrir la page",
     help: "Aide",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "Application Android de suivi du temps. Essai gratuit de 14 jours, puis achat unique. Plus de 70 langues. Anciennement Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync", "Un endroit commun pour l’entreprise, l’entretien et les conducteurs. Entretiens et réparations restent à jour. Dans le navigateur, rien à installer. Essai de 30 jours."],
       ["iqrallynote.html", "iqRallyNote", "Application Android pour tablette, pour éditer les notes de rallye. Recce par dictée vocale, bibliothèque de symboles, mode compétition et export PDF. Le contenu reste sur l’appareil de l’utilisateur."],
+      ["iqarcweld.html", "iqArcWeld™", "Un programme Windows qui crée, directement à partir d’un modèle 3D, un programme de soudage prêt à l’emploi pour un robot de soudage."],
     ],
   },
   es: {
     metaTitle: "Productos | IQSoftCore",
-    metaDescription: "Productos de IqSoftCore: iqFleetSync™, iqRallyNote™ e iqWorkLog™. iqRallyNote™ e iqWorkLog™ están en camino.",
+    metaDescription: "Productos de IqSoftCore: iqFleetSync™, iqRallyNote™, iqWorkLog™ e iqArcWeld™. iqRallyNote™, iqWorkLog™ e iqArcWeld™ están en camino.",
     title: "Productos",
-    intro: "Los productos de IqSoftCore. iqFleetSync™ está disponible en el navegador. iqRallyNote™ e iqWorkLog™ están en camino. Abre un nombre para ver la página de ese producto.",
+    intro: "Los productos de IqSoftCore. iqFleetSync™ está disponible en el navegador. iqRallyNote™, iqWorkLog™ e iqArcWeld™ están en camino. Abre un nombre para ver la página de ese producto.",
     openPage: "Abrir la página",
     help: "Ayuda",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "App Android de control de horas. Prueba gratis de 14 días y después una compra única. Más de 70 idiomas. Antes Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync", "Un sitio común para la empresa, el mantenimiento y los conductores. Servicios y reparaciones al día. En el navegador, nada que instalar. Prueba de 30 días."],
       ["iqrallynote.html", "iqRallyNote", "Aplicación Android para tableta, para editar las notas de rally. Recce por dictado de voz, biblioteca de símbolos propia, modo competición y exportación a PDF. El contenido permanece en el dispositivo del usuario."],
+      ["iqarcweld.html", "iqArcWeld™", "Un programa para Windows que crea, directamente a partir de un modelo 3D, un programa de soldadura listo para un robot de soldadura."],
     ],
   },
   pt: {
@@ -134,80 +142,86 @@ const APPS_INDEX = {
   },
   it: {
     metaTitle: "Prodotti | IQSoftCore",
-    metaDescription: "Prodotti di IqSoftCore: iqFleetSync™, iqRallyNote™ e iqWorkLog™. iqRallyNote™ e iqWorkLog™ sono in arrivo.",
+    metaDescription: "Prodotti di IqSoftCore: iqFleetSync™, iqRallyNote™, iqWorkLog™ e iqArcWeld™. iqRallyNote™, iqWorkLog™ e iqArcWeld™ sono in arrivo.",
     title: "Prodotti",
-    intro: "I prodotti di IqSoftCore. iqFleetSync™ è disponibile nel browser. iqRallyNote™ e iqWorkLog™ sono in arrivo. Apri un nome per vedere la pagina di quel prodotto.",
+    intro: "I prodotti di IqSoftCore. iqFleetSync™ è disponibile nel browser. iqRallyNote™, iqWorkLog™ e iqArcWeld™ sono in arrivo. Apri un nome per vedere la pagina di quel prodotto.",
     openPage: "Apri la pagina",
     help: "Guida",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "App Android per le ore di lavoro. Prova gratuita di 14 giorni, poi un acquisto una tantum. Oltre 70 lingue. Prima Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync", "Un posto comune per azienda, officina e conducenti. Manutenzioni e riparazioni aggiornate. Nel browser, niente da installare. Prova di 30 giorni."],
       ["iqrallynote.html", "iqRallyNote", "App Android per tablet per modificare le note di rally. Recce con dettatura vocale, libreria di simboli propria, modalità gara ed esportazione PDF. Il contenuto resta sul dispositivo dell’utente."],
+      ["iqarcweld.html", "iqArcWeld™", "Un programma per Windows che crea, direttamente da un modello 3D, un programma di saldatura pronto per un robot di saldatura."],
     ],
   },
   pl: {
     metaTitle: "Produkty | IQSoftCore",
-    metaDescription: "Produkty IqSoftCore: iqFleetSync™, iqRallyNote™ i iqWorkLog™. iqRallyNote™ i iqWorkLog™ są wkrótce.",
+    metaDescription: "Produkty IqSoftCore: iqFleetSync™, iqRallyNote™, iqWorkLog™ i iqArcWeld™. iqRallyNote™, iqWorkLog™ i iqArcWeld™ są wkrótce.",
     title: "Produkty",
-    intro: "Produkty IqSoftCore. iqFleetSync™ jest dostępny w przeglądarce. iqRallyNote™ i iqWorkLog™ są wkrótce. Otwórz nazwę, aby zobaczyć stronę produktu.",
+    intro: "Produkty IqSoftCore. iqFleetSync™ jest dostępny w przeglądarce. iqRallyNote™, iqWorkLog™ i iqArcWeld™ są wkrótce. Otwórz nazwę, aby zobaczyć stronę produktu.",
     openPage: "Otwórz stronę",
     help: "Pomoc",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "Aplikacja Android do ewidencji czasu pracy. 14 dni bezpłatnie, potem jednorazowy zakup. Ponad 70 języków. Dawniej Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync", "Wspólne miejsce dla firmy, serwisu i kierowców. Przeglądy i naprawy na bieżąco. W przeglądarce, nic do instalacji. 30 dni próbnie."],
       ["iqrallynote.html", "iqRallyNote", "Aplikacja na tablet z Androidem do edycji notatek rajdowych. Recce dyktowaniem głosowym, własna biblioteka symboli, tryb zawodów i eksport PDF. Treść zostaje na urządzeniu użytkownika."],
+      ["iqarcweld.html", "iqArcWeld™", "Program dla systemu Windows, który tworzy gotowy program spawalniczy dla robota spawalniczego prosto z modelu 3D."],
     ],
   },
   cs: {
     metaTitle: "Produkty | IQSoftCore",
-    metaDescription: "Produkty IqSoftCore: iqFleetSync™, iqRallyNote™ a iqWorkLog™. iqRallyNote™ a iqWorkLog™ připravujeme.",
+    metaDescription: "Produkty IqSoftCore: iqFleetSync™, iqRallyNote™, iqWorkLog™ a iqArcWeld™. iqRallyNote™, iqWorkLog™ a iqArcWeld™ připravujeme.",
     title: "Produkty",
-    intro: "Produkty IqSoftCore. iqFleetSync™ je dostupný v prohlížeči. iqRallyNote™ a iqWorkLog™ připravujeme. Otevřete název a zobrazí se stránka produktu.",
+    intro: "Produkty IqSoftCore. iqFleetSync™ je dostupný v prohlížeči. iqRallyNote™, iqWorkLog™ a iqArcWeld™ připravujeme. Otevřete název a zobrazí se stránka produktu.",
     openPage: "Otevřít stránku",
     help: "Nápověda",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "Androidová aplikace pro evidenci pracovní doby. 14 dní zdarma, pak jednorázový nákup. Více než 70 jazyků. Dříve Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync", "Společné místo pro firmu, údržbu a řidiče. Servisy a opravy zůstávají aktuální. V prohlížeči, nic k instalaci. 30 dní na zkoušku."],
       ["iqrallynote.html", "iqRallyNote", "Tabletová aplikace pro Android k úpravě rallyových zápisů. Recce hlasovým diktátem, vlastní knihovna symbolů, závodní režim a export do PDF. Obsah zůstává v zařízení uživatele."],
+      ["iqarcweld.html", "iqArcWeld™", "Program pro Windows, který přímo z 3D modelu vytvoří hotový svařovací program pro svařovací robot."],
     ],
   },
   et: {
     metaTitle: "Tooted | IQSoftCore",
-    metaDescription: "IqSoftCore tooted: iqFleetSync™, iqRallyNote™ ja iqWorkLog™. iqRallyNote™ ja iqWorkLog™ on tulekul.",
+    metaDescription: "IqSoftCore tooted: iqFleetSync™, iqRallyNote™, iqWorkLog™ ja iqArcWeld™. iqRallyNote™, iqWorkLog™ ja iqArcWeld™ on tulekul.",
     title: "Tooted",
-    intro: "IqSoftCore tooted. iqFleetSync™ on brauseris olemas. iqRallyNote™ ja iqWorkLog™ on tulekul. Ava nimi, et näha toote lehte.",
+    intro: "IqSoftCore tooted. iqFleetSync™ on brauseris olemas. iqRallyNote™, iqWorkLog™ ja iqArcWeld™ on tulekul. Ava nimi, et näha toote lehte.",
     openPage: "Ava leht",
     help: "Abikeskus",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "Androidi rakendus töötundide kirjapanekuks. 14 päeva tasuta proovida, seejärel ühekordne ost. Üle 70 keele. Endine Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync™", "Ettevõtte, hoolduse ja juhtide ühine koht. Hooldus ja remont püsivad ajakohasena. Brauseris, midagi ei paigaldata. 30 päeva proovida."],
       ["iqrallynote.html", "iqRallyNote™", "Androidi tahvlirakendus rallimärkmete muutmiseks. Luure hääldikteerimisega, oma sümbolite kogu, võistlusrežiim ja PDF-eksport. Sisu jääb kasutaja seadmesse."],
+      ["iqarcweld.html", "iqArcWeld™", "Windowsi programm, mis teeb keevitusrobotile 3D-mudelist otse valmis keevitusprogrammi."],
     ],
   },
   lv: {
     metaTitle: "Produkti | IQSoftCore",
-    metaDescription: "IqSoftCore produkti: iqFleetSync™, iqRallyNote™ un iqWorkLog™. iqRallyNote™ un iqWorkLog™ drīzumā.",
+    metaDescription: "IqSoftCore produkti: iqFleetSync™, iqRallyNote™, iqWorkLog™ un iqArcWeld™. iqRallyNote™, iqWorkLog™ un iqArcWeld™ drīzumā.",
     title: "Produkti",
-    intro: "IqSoftCore produkti. iqFleetSync™ ir pieejams pārlūkā. iqRallyNote™ un iqWorkLog™ drīzumā. Atveriet nosaukumu, lai redzētu produkta lapu.",
+    intro: "IqSoftCore produkti. iqFleetSync™ ir pieejams pārlūkā. iqRallyNote™, iqWorkLog™ un iqArcWeld™ drīzumā. Atveriet nosaukumu, lai redzētu produkta lapu.",
     openPage: "Atvērt lapu",
     help: "Palīdzība",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "Android lietotne darba stundu uzskaitei. 14 dienu bezmaksas izmēģinājums, pēc tam vienreizējs pirkums. Vairāk nekā 70 valodas. Agrāk Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync™", "Kopīga vieta uzņēmumam, apkopei un vadītājiem. Apkope un remonts paliek aktuāli. Pārlūkā, nekas nav jāinstalē. 30 dienu izmēģinājums."],
       ["iqrallynote.html", "iqRallyNote™", "Android planšetes lietotne rallija piezīmju rediģēšanai. Iepazīšana ar balss diktēšanu, savs simbolu krājums, sacensību režīms un PDF eksports. Saturs paliek lietotāja ierīcē."],
+      ["iqarcweld.html", "iqArcWeld™", "Windows programma, kas no 3D modeļa tieši izveido gatavu metināšanas programmu metināšanas robotam."],
     ],
   },
   lt: {
     metaTitle: "Produktai | IQSoftCore",
-    metaDescription: "IqSoftCore produktai: iqFleetSync™, iqRallyNote™ ir iqWorkLog™. iqRallyNote™ ir iqWorkLog™ netrukus.",
+    metaDescription: "IqSoftCore produktai: iqFleetSync™, iqRallyNote™, iqWorkLog™ ir iqArcWeld™. iqRallyNote™, iqWorkLog™ ir iqArcWeld™ netrukus.",
     title: "Produktai",
-    intro: "IqSoftCore produktai. iqFleetSync™ pasiekiamas naršyklėje. iqRallyNote™ ir iqWorkLog™ netrukus. Atidarykite pavadinimą ir pamatysite produkto puslapį.",
+    intro: "IqSoftCore produktai. iqFleetSync™ pasiekiamas naršyklėje. iqRallyNote™, iqWorkLog™ ir iqArcWeld™ netrukus. Atidarykite pavadinimą ir pamatysite produkto puslapį.",
     openPage: "Atidaryti puslapį",
     help: "Pagalba",
     products: [
       ["tuntilappu.html", "iqWorkLog™", "Android programa darbo valandų apskaitai. 14 dienų nemokamas bandymas, paskui vienkartinis pirkimas. Daugiau kaip 70 kalbų. Anksčiau Tuntilappu."],
       ["iqfleetsync.html", "iqFleetSync™", "Bendra vieta įmonei, priežiūrai ir vairuotojams. Priežiūra ir remontas lieka atnaujinti. Naršyklėje, nieko diegti nereikia. 30 dienų bandymas."],
       ["iqrallynote.html", "iqRallyNote™", "Android planšetės programa ralio užrašams. Žvalgyba balsu, sava simbolių biblioteka, varžybų režimas ir PDF eksportas. Turinys lieka naudotojo įrenginyje."],
+      ["iqarcweld.html", "iqArcWeld™", "Windows programa, kuri iš 3D modelio tiesiogiai sukuria paruoštą suvirinimo programą suvirinimo robotui."],
     ],
   },
   ja: {
@@ -285,8 +299,9 @@ function renderAppsPage(lang) {
     "tuntilappu.html": "assets/iqworklog-icon.svg",
     "iqfleetsync.html": "assets/iqfleetsync-icon.svg",
     "iqrallynote.html": "assets/iqrallynote-icon.svg",
+    "iqarcweld.html": "assets/logo.svg",
   };
-  const order = ["iqfleetsync.html", "iqrallynote.html", "tuntilappu.html"];
+  const order = ["iqfleetsync.html", "iqrallynote.html", "tuntilappu.html", "iqarcweld.html"];
   const products = order
     .map((href) => page.products.find((item) => item[0] === href))
     .filter(Boolean);
@@ -297,7 +312,9 @@ function renderAppsPage(lang) {
         ? "iqFleetSync™"
         : href === "iqrallynote.html"
           ? "iqRallyNote™"
-          : name;
+          : href === "iqarcweld.html"
+            ? "iqArcWeld™"
+            : name;
       const safeName = escapeAppsIndexHtml(displayName);
       const status = href === "iqfleetsync.html"
         ? `<p class="status-pill">${escapeAppsIndexHtml(ui.statusLive || "Käytettävissä selaimessa")}</p>`
