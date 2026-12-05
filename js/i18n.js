@@ -37,7 +37,7 @@ const translations = {
     labelLocation: "Osoite",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Suomi",
     footerRights: "Kaikki oikeudet pidätetään.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ ja iqWorkLog™ ovat IqSoftCoren tavaramerkkejä.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ ja iqArcWeld™ ovat IqSoftCoren tavaramerkkejä.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Suomi",
   },
   en: {
@@ -78,7 +78,7 @@ const translations = {
     labelLocation: "Address",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Finland",
     footerRights: "All rights reserved.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ and iqWorkLog™ are trademarks of IqSoftCore.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ and iqArcWeld™ are trademarks of IqSoftCore.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Finland",
   },
   sv: {
@@ -119,7 +119,7 @@ const translations = {
     labelLocation: "Adress",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Finland",
     footerRights: "Alla rättigheter förbehållna.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ och iqWorkLog™ är varumärken som tillhör IqSoftCore.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ och iqArcWeld™ är varumärken som tillhör IqSoftCore.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Finland",
   },
   no: {
@@ -160,7 +160,7 @@ const translations = {
     labelLocation: "Adresse",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Finland",
     footerRights: "Alle rettigheter forbeholdt.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ og iqWorkLog™ er varemerker som tilhører IqSoftCore.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ og iqArcWeld™ er varemerker som tilhører IqSoftCore.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Finland",
   },
   da: {
@@ -201,7 +201,7 @@ const translations = {
     labelLocation: "Adresse",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Finland",
     footerRights: "Alle rettigheder forbeholdes.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ og iqWorkLog™ er varemærker, der tilhører IqSoftCore.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ og iqArcWeld™ er varemærker, der tilhører IqSoftCore.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Finland",
   },
   de: {
@@ -242,7 +242,7 @@ const translations = {
     labelLocation: "Anschrift",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Finnland",
     footerRights: "Alle Rechte vorbehalten.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ und iqWorkLog™ sind Marken von IqSoftCore.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ und iqArcWeld™ sind Marken von IqSoftCore.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Finnland",
   },
   es: {
@@ -283,7 +283,7 @@ const translations = {
     labelLocation: "Dirección",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Finlandia",
     footerRights: "Todos los derechos reservados.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ e iqWorkLog™ son marcas de IqSoftCore.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ e iqArcWeld™ son marcas de IqSoftCore.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Finlandia",
   },
   it: {
@@ -324,7 +324,7 @@ const translations = {
     labelLocation: "Indirizzo",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Finlandia",
     footerRights: "Tutti i diritti riservati.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ e iqWorkLog™ sono marchi di IqSoftCore.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ e iqArcWeld™ sono marchi di IqSoftCore.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Finlandia",
   },
   ja: {
@@ -365,7 +365,7 @@ const translations = {
     labelLocation: "住所",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, フィンランド",
     footerRights: "無断転載を禁じます。",
-    footerTrademarks: "iqFleetSync™、iqRallyNote™およびiqWorkLog™は、IqSoftCoreの商標です。",
+    footerTrademarks: "iqFleetSync™、iqRallyNote™、iqWorkLog™およびiqArcWeld™は、IqSoftCoreの商標です。",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, フィンランド",
   },
   ko: {
@@ -406,7 +406,7 @@ const translations = {
     labelLocation: "주소",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, 핀란드",
     footerRights: "모든 권리 보유.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ 및 iqWorkLog™는 IqSoftCore의 상표입니다.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ 및 iqArcWeld™는 IqSoftCore의 상표입니다.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, 핀란드",
   },
   fr: {
@@ -443,7 +443,7 @@ const translations = {
     labelLocation: "Adresse",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Finlande",
     footerRights: "Tous droits réservés.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ et iqWorkLog™ sont des marques d’IqSoftCore.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ et iqArcWeld™ sont des marques d’IqSoftCore.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Finlande",
   },
   pt: {
@@ -480,7 +480,7 @@ const translations = {
     labelLocation: "Endereço",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Finlândia",
     footerRights: "Todos os direitos reservados.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ e iqWorkLog™ são marcas da IqSoftCore.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ e iqArcWeld™ são marcas da IqSoftCore.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Finlândia",
   },
   nl: {
@@ -517,7 +517,7 @@ const translations = {
     labelLocation: "Adres",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Finland",
     footerRights: "Alle rechten voorbehouden.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ en iqWorkLog™ zijn handelsmerken van IqSoftCore.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ en iqArcWeld™ zijn handelsmerken van IqSoftCore.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Finland",
   },
   pl: {
@@ -554,7 +554,7 @@ const translations = {
     labelLocation: "Adres",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Finlandia",
     footerRights: "Wszelkie prawa zastrzeżone.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ i iqWorkLog™ są znakami towarowymi IqSoftCore.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ i iqArcWeld™ są znakami towarowymi IqSoftCore.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Finlandia",
   },
   cs: {
@@ -591,7 +591,7 @@ const translations = {
     labelLocation: "Adresa",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Finsko",
     footerRights: "Všechna práva vyhrazena.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ a iqWorkLog™ jsou ochranné známky společnosti IqSoftCore.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ a iqArcWeld™ jsou ochranné známky společnosti IqSoftCore.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Finsko",
   },
   zh: {
@@ -628,7 +628,7 @@ const translations = {
     labelLocation: "地址",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, 芬兰",
     footerRights: "保留所有权利。",
-    footerTrademarks: "iqFleetSync™、iqRallyNote™ 和 iqWorkLog™ 是 IqSoftCore 的商标。",
+    footerTrademarks: "iqFleetSync™、iqRallyNote™、iqWorkLog™ 和 iqArcWeld™ 是 IqSoftCore 的商标。",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, 芬兰",
   },
   et: {
@@ -669,7 +669,7 @@ const translations = {
     labelLocation: "Aadress",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Soome",
     footerRights: "Kõik õigused kaitstud.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ ja iqWorkLog™ on IqSoftCore’i kaubamärgid.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ ja iqArcWeld™ on IqSoftCore’i kaubamärgid.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Soome",
   },
   lv: {
@@ -710,7 +710,7 @@ const translations = {
     labelLocation: "Adrese",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Somija",
     footerRights: "Visas tiesības aizsargātas.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ un iqWorkLog™ ir IqSoftCore preču zīmes.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ un iqArcWeld™ ir IqSoftCore preču zīmes.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Somija",
   },
   lt: {
@@ -751,7 +751,7 @@ const translations = {
     labelLocation: "Adresas",
     locationValue: "Siihtalantie 56, 62710 Kurejoki, Suomija",
     footerRights: "Visos teisės saugomos.",
-    footerTrademarks: "iqFleetSync™, iqRallyNote™ ir iqWorkLog™ yra IqSoftCore prekių ženklai.",
+    footerTrademarks: "iqFleetSync™, iqRallyNote™, iqWorkLog™ ir iqArcWeld™ yra IqSoftCore prekių ženklai.",
     footerIdentity: "toiminimi IqSoftCore · Y-tunnus 3658340-4 · Siihtalantie 56, 62710 Kurejoki, Suomija",
   },
 };
@@ -1085,6 +1085,10 @@ function applyTranslations(lang) {
 
   if (typeof renderRallyNotePage === "function") {
     renderRallyNotePage(lang);
+  }
+
+  if (typeof renderArcWeldPage === "function") {
+    renderArcWeldPage(lang);
   }
 
   if (typeof renderPricingPage === "function") {
